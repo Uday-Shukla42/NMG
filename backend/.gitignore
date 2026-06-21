@@ -1,0 +1,16 @@
+/vendor
+/node_modules
+/.env
+/.env.*
+!/.env.example
+/database/database.sqlite
+/storage/*.key
+/storage/logs/*.log
+/storage/framework/cache/*
+/storage/framework/sessions/*
+/storage/framework/views/*
+.phpunit.result.cache
+docker-compose.override.yml
+Homestead.json
+Homestead.yaml
+.DS_Store
